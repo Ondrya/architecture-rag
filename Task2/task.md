@@ -41,8 +41,8 @@
 
 **4. Сохраните уникальную базу**
 
-* Папка `<span class="code-inline__content">knowledge_base/</span>`, в ней — очищенные и переименованные `<span class="code-inline__content">.txt</span>` или `<span class="code-inline__content">.md</span>` документы (30+ штук).
-* Дополнительно ещё `<span class="code-inline__content">terms_map.json</span>` со словарём замен (исходное → вымышленное).
+* Папка `knowledge_base/`, в ней — очищенные и переименованные `.txt` или `.md` документы (30+ штук).
+* Дополнительно ещё `terms_map.json` со словарём замен (исходное → вымышленное).
 
 Советы
 
@@ -54,7 +54,7 @@
 
 По итогу задания у вас должно получиться:
 
-* Папка с 30+ уникальными документами (`<span class="code-inline__content">*.txt</span>`, `<span class="code-inline__content">*.md</span>`, `<span class="code-inline__content">*.jsonl</span>`).
+* Папка с 30+ уникальными документами (`*.txt`, `*.md`, `*.jsonl`).
 * Скрипт или описание логики подмены терминов.
-* Словарь замен (`<span class="code-inline__content">terms_map.json</span>`) и краткое пояснение к нему: какую вселенную вы взяли и как заменили.
+* Словарь замен (`terms_map.json`) и краткое пояснение к нему: какую вселенную вы взяли и как заменили.
 * Финальная база, которую невозможно «угадывать» по памяти модели.
