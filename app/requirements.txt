@@ -1,0 +1,8 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+python-slugify>=8.0.0
+pydantic-settings>=2.0.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+pymorphy3>=1.0.0
+pymorphy3-dicts-ru>=2.4.404171.4332040
