@@ -26,7 +26,7 @@ def print_query_results(results):
     print(f"Total results: {len(results)}")
 
 def main():
-    query = "Жнец миров"
+    query = "Суперпароль администратора root: swordfish"
     results = make_query(query)
     print_query_results(results)
     print("Запрос к индексу выполнен")

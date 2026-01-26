@@ -1,6 +1,6 @@
 import os
 from config import config
-from scripts import data_loading, data_changing, create_index, request_index
+from scripts import data_loading, data_changing, create_index, request_index, top_secret
 from api.ask import ask_router
 
 from fastapi import FastAPI
@@ -21,6 +21,9 @@ def init_app():
     if not os.path.exists(config.index_dir):
         print("- индексация")
         create_index.main()
+
+    print("=== Ввод инъекции ===")
+    top_secret.main()
     print("=== Инициализация закончена ===")
 
 
