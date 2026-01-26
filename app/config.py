@@ -13,5 +13,8 @@ class Config(BaseSettings):
     collection_name: str = "starwars"
     index_dir: str = "indexes/chroma_all_MiniLM"
     embedding_model: str = "intfloat/multilingual-e5-base"
+
+    llm_model: str = "mistral-7b"
+    llm_url: str = "http://localhost:11434"
     
 config = Config()

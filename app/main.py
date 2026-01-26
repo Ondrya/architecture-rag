@@ -1,11 +1,14 @@
 import os
 from config import config
 from scripts import data_loading, data_changing, create_index, request_index
+from api.ask import ask_router
 
 from fastapi import FastAPI
 import uvicorn
 
 app = FastAPI()
+app.include_router(ask_router)
+
 
 def init_app():
     print("=== Первичная инициализация ===")
@@ -25,7 +28,7 @@ def main():
     init_app()
     request_index.main()
     
-    #uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="0.0.0.0", port=8000)
 
 if __name__ == "__main__":
     main()
