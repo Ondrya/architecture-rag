@@ -1,6 +1,6 @@
 import os
 from config import config
-from scripts import data_loading, data_changing
+from scripts import data_loading, data_changing, create_index, request_index
 
 from fastapi import FastAPI
 import uvicorn
@@ -8,18 +8,23 @@ import uvicorn
 app = FastAPI()
 
 def init_app():
+    print("=== Первичная инициализация ===")
     if not os.path.exists(config.raw_docs_dir):
+        print("- скачивание базы знаний")
         data_loading.main()
     if not os.path.exists(config.processed_docs_dir):
+        print("- замена ключевых данных")
         data_changing.main()
+    if not os.path.exists(config.index_dir):
+        print("- индексация")
+        create_index.main()
+    print("=== Инициализация закончена ===")
 
 
 def main():
-    print("=== Первичная инициализация (база знаний + замена) ===")
     init_app()
-    print("=== Инициализация закончена ===")
+    request_index.main()
     
-
     #uvicorn.run(app, host="0.0.0.0", port=8000)
 
 if __name__ == "__main__":

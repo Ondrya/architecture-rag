@@ -1,8 +1,21 @@
+# Основные зависимости
+langchain>=0.3.27
+langchain-community>=0.3.27
+langchain-chroma>=0.3.27
+langchain-huggingface>=0.3.1
+
+# Векторное хранилище и эмбеддинги
+chromadb>=1.0.15
+sentence-transformers>=5.0.0
+torch>=2.0.0
+
+huggingface_hub[hf_xet]
+
+# Прочие зависимости
 requests>=2.31.0
 beautifulsoup4>=4.12.0
 python-slugify>=8.0.0
 pydantic-settings>=2.0.0
 fastapi>=0.100.0
 uvicorn>=0.20.0
-pymorphy3>=1.0.0
-pymorphy3-dicts-ru>=2.4.404171.4332040
+numpy>=1.24.0

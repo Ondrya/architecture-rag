@@ -4,14 +4,14 @@
 
 ### Что нужно сделать
 
-1. **Выберите эмбеддинг-модель.** Используйте ту, что вы уже выбрали в Задании 1 (например, `<span class="code-inline__content">all-MiniLM-L6-v2</span>`, `<span class="code-inline__content">text-embedding-ada-002</span>`, `<span class="code-inline__content">bge-base-en</span>` и другие).
+1. **Выберите эмбеддинг-модель.** Используйте ту, что вы уже выбрали в Задании 1 (например, `all-MiniLM-L6-v2`, `text-embedding-ada-002`, `bge-base-en` и другие).
    Желательно указать:
    * Название модели
    * Ссылку на репозиторий / API
    * Размер эмбеддингов
 2. **Преобразуйте тексты в чанки**
    * Разбейте текстовые документы на **логически связанные чанки** (по 100–300 слов или по 500–1000 токенов). При этом вам нужно сохранить оригинальный источник и позицию, чтобы впоследствии бот смог опираться на них для цитирования и объяснений.
-   * Используйте готовые функции (например, `<span class="code-inline__content">RecursiveCharacterTextSplitter</span>` в LangChain).
+   * Используйте готовые функции (например, ` RecursiveCharacterTextSplitter ` в LangChain).
 3. **Сгенерируйте эмбеддинги**
    * Получите векторное представление каждого чанка с помощью выбранной модели.
    * Сохраняйте сопутствующие метаданные: путь к файлу, заголовок, id чанка и т. д.
@@ -30,8 +30,8 @@
 
 По итогу задания у вас должно получиться:
 
-* Созданный индекс (например: `<span class="code-inline__content">faiss.index</span>`, `<span class="code-inline__content">chroma.db</span>`, `<span class="code-inline__content">qdrant_snapshot</span>` или `<span class="code-inline__content">.json</span>` / `<span class="code-inline__content">.pkl</span>` с сериализованным индексом).
-* Код, с помощью которого создавался и сохранялся индекс (`<span class="code-inline__content">build_index.py</span>` или `<span class="code-inline__content">indexing.ipynb</span>`).
+* Созданный индекс (например: `faiss.index`, `chroma.db`, `qdrant_snapshot` или `.json` / `.pkl` с сериализованным индексом).
+* Код, с помощью которого создавался и сохранялся индекс (`build_index.py` или ` indexing.ipynb `).
 * Пример запроса к индексу: поисковый запрос + найденные чанки.
 
 **Краткий README/описание:**
